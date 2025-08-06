@@ -1,0 +1,187 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Exploring the Hidden Gems of Bali’s Beaches",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Destination",
+      "author": "Emma Thompson",
+      "authorPic": "author1.jpg",
+      "published_date": "July 10, 2023",
+      "reading_time": "7 minutes",
+      "content": "Bali’s less-traveled beaches offer stunning views and serene atmospheres for travelers seeking peace away from the crowds...",
+      "tags": [
+        "Travel",
+        "Beaches"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "A Guide to Iceland’s Magical Northern Lights",
+      "image": "https://images.unsplash.com/photo-1486308510493-cb94b2e4f6aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Destination",
+      "author": "Liam Johnson",
+      "authorPic": "author2.jpg",
+      "published_date": "August 5, 2023",
+      "reading_time": "6 minutes",
+      "content": "Witness the spectacular northern lights in Iceland — learn the best months, locations, and tips to capture this natural phenomenon...",
+      "tags": [
+        "Travel",
+        "Nature"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Discovering Japan’s Ancient Temples in Kyoto",
+      "image": "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Destination",
+      "author": "Sophie Lee",
+      "authorPic": "author3.jpg",
+      "published_date": "September 1, 2023",
+      "reading_time": "8 minutes",
+      "content": "Kyoto’s ancient temples offer a glimpse into Japan’s rich history and culture — here’s a guide to the must-see sites...",
+      "tags": [
+        "Culture",
+        "Travel"
+      ]
+    },
+
+    {
+      "id": 4,
+      "title": "10 Classic Italian Pasta Recipes You Should Try",
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Culinary",
+      "author": "Marco Rossi",
+      "authorPic": "author4.jpg",
+      "published_date": "July 20, 2023",
+      "reading_time": "9 minutes",
+      "content": "From spaghetti carbonara to penne arrabbiata, these classic Italian pasta recipes bring authentic flavors to your kitchen...",
+      "tags": [
+        "Italian",
+        "Recipes"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Art of French Pastry: Croissants and Beyond",
+      "image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Culinary",
+      "author": "Claire Dubois",
+      "authorPic": "author5.jpg",
+      "published_date": "August 15, 2023",
+      "reading_time": "10 minutes",
+      "content": "Mastering French pastries like croissants and éclairs is an art. Discover the techniques and tips from top bakers...",
+      "tags": [
+        "French",
+        "Baking"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Exploring Vegan Cuisine: Delicious and Healthy",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Culinary",
+      "author": "Maya Patel",
+      "authorPic": "author6.jpg",
+      "published_date": "September 10, 2023",
+      "reading_time": "7 minutes",
+      "content": "Vegan food can be flavorful and satisfying. Here are some recipes and tips to enjoy a healthy plant-based diet...",
+      "tags": [
+        "Vegan",
+        "Healthy"
+      ]
+    },
+
+    {
+      "id": 7,
+      "title": "Minimalist Living: Simplify Your Space and Mind",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Lifestyle",
+      "author": "Nina Roberts",
+      "authorPic": "author7.jpg",
+      "published_date": "July 25, 2023",
+      "reading_time": "6 minutes",
+      "content": "Minimalism isn’t just a design style — it’s a lifestyle. Learn how to declutter your home and mental space...",
+      "tags": [
+        "Minimalism",
+        "Wellness"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Daily Meditation for Stress Relief",
+      "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Lifestyle",
+      "author": "Lucas Green",
+      "authorPic": "author8.jpg",
+      "published_date": "August 18, 2023",
+      "reading_time": "5 minutes",
+      "content": "Meditation can be a powerful tool for reducing stress. Here’s a beginner-friendly guide to get started daily...",
+      "tags": [
+        "Meditation",
+        "Health"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Work-Life Balance Tips for Remote Workers",
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Lifestyle",
+      "author": "Emily Clark",
+      "authorPic": "author9.jpg",
+      "published_date": "September 5, 2023",
+      "reading_time": "7 minutes",
+      "content": "Remote work can blur boundaries. Here are tips to keep your work and personal life balanced and healthy...",
+      "tags": [
+        "Work",
+        "Productivity"
+      ]
+    },
+
+    {
+      "id": 10,
+      "title": "10 Productivity Hacks to Maximize Your Day",
+      "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Tips & Hacks",
+      "author": "Michael Brown",
+      "authorPic": "author10.jpg",
+      "published_date": "July 15, 2023",
+      "reading_time": "6 minutes",
+      "content": "Boost your productivity with these simple but effective hacks to get more done in less time...",
+      "tags": [
+        "Productivity",
+        "Hacks"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "How to Save Money on Groceries Without Sacrificing Quality",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Tips & Hacks",
+      "author": "Olivia Smith",
+      "authorPic": "author11.jpg",
+      "published_date": "August 12, 2023",
+      "reading_time": "5 minutes",
+      "content": "Save money on your grocery bills by planning smart and choosing quality products without breaking the bank...",
+      "tags": [
+        "Money",
+        "Savings"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Quick Home Repairs Anyone Can Do",
+      "image": "https://images.unsplash.com/photo-1522199755839-a2bacb67c546?ixlib=rb-4.0.3&auto=format&fit=crop&w=430&q=80",
+      "category": "Tips & Hacks",
+      "author": "James Wilson",
+      "authorPic": "author12.jpg",
+      "published_date": "September 3, 2023",
+      "reading_time": "8 minutes",
+      "content": "Learn simple home repairs that can save you money and keep your home in great shape...",
+      "tags": [
+        "DIY",
+        "Home"
+      ]
+    }
+  ]
+}
