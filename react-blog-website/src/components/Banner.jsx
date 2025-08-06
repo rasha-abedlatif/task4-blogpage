@@ -4,6 +4,7 @@ import { Pagination, Autoplay, EffectFade } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/effect-fade';
+import { motion } from 'framer-motion';
 
 const slides = [
   {
@@ -28,7 +29,7 @@ const slides = [
 
 const Banner = () => {
   return (
- <div className="relative w-full h-screen overflow-hidden z-0"> {/* z-0 to stay behind navbar */}
+    <div className="relative w-full h-screen overflow-hidden z-0">
       <Swiper
         modules={[Pagination, Autoplay, EffectFade]}
         pagination={{
@@ -43,28 +44,51 @@ const Banner = () => {
       >
         {slides.map((slide, index) => (
           <SwiperSlide key={index}>
-            <div
+            <motion.div
               className="w-full h-full bg-cover bg-center relative"
               style={{ backgroundImage: `url(${slide.image})` }}
+              initial={{ scale: 1.05 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 1.5 }}
             >
               {/* Overlay */}
               <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/10 z-10" />
 
               {/* Text Content */}
-              <div className="absolute inset-0 flex items-center justify-start px-6 md:px-20 z-20">
+              <motion.div
+                className="absolute inset-0 flex items-center justify-start px-6 md:px-20 z-20"
+                initial={{ opacity: 0, x: -40 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.4, duration: 1 }}
+              >
                 <div className="text-white max-w-xl space-y-5">
-                  <span className="bg-white/20 px-4 py-1 rounded-full text-sm tracking-wide uppercase shadow-md backdrop-blur-sm inline-block">
+                  <motion.span
+                    className="bg-white/20 px-4 py-1 rounded-full text-sm tracking-wide uppercase shadow-md backdrop-blur-sm inline-block"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.6, duration: 0.6 }}
+                  >
                     {slide.category}
-                  </span>
-                  <h1 className="text-4xl md:text-6xl font-extrabold leading-tight drop-shadow-lg">
+                  </motion.span>
+                  <motion.h1
+                    className="text-4xl md:text-6xl font-extrabold leading-tight drop-shadow-lg"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.8, duration: 0.8 }}
+                  >
                     {slide.title}
-                  </h1>
-                  <p className="text-gray-200 text-base md:text-lg leading-relaxed drop-shadow-md">
+                  </motion.h1>
+                  <motion.p
+                    className="text-gray-200 text-base md:text-lg leading-relaxed drop-shadow-md"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 1.0, duration: 0.8 }}
+                  >
                     {slide.subtitle}
-                  </p>
+                  </motion.p>
                 </div>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
           </SwiperSlide>
         ))}
       </Swiper>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { FaFacebook, FaDribbble, FaTwitter, FaBars, FaXmark } from "react-icons/fa6";
+import { motion } from "framer-motion";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,20 +16,22 @@ const Navbar = () => {
   ];
 
   return (
-<header className="top-0 left-0 right-0 z-50 shadow-none">
-  <nav className="px-6 py-4 max-w-7xl mx-auto flex justify-between items-center">
-        
-      {/* Logo */}
-<a href='/' className='inline-block'>
-  <img 
-    src='/images/logo.png' 
-    alt='Blog Logo' 
-    className='h-10 scale-200 object-contain transition-transform duration-200 ml-4' 
-  />
-</a>
+    <motion.header
+      className="top-0 left-0 right-0 z-50 shadow-none"
+      initial={{ y: -80, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+    >
+      <nav className="px-6 py-4 max-w-7xl mx-auto flex justify-between items-center">
 
+        <a href='/' className='inline-block'>
+          <img 
+            src='/images/logo.png' 
+            alt='Blog Logo' 
+            className='h-10 scale-200 object-contain transition-transform duration-200 ml-4' 
+          />
+        </a>
 
-        {/* Nav Links */}
         <ul className='md:flex gap-10 text-[17px] hidden font-medium'>
           {navItems.map(({ path, link }) => (
             <li key={path}>
@@ -46,7 +49,6 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Socials + Buttons */}
         <div className='hidden lg:flex items-center gap-5'>
           <div className='flex gap-3 text-lg'>
             <a href='/' className='hover:bg-[#9FC49F] hover:text-white p-2 rounded-full transition duration-200'><FaFacebook /></a>
@@ -62,7 +64,6 @@ const Navbar = () => {
           </button>
         </div>
 
-        {/* Mobile Toggle */}
         <div className='md:hidden'>
           <button onClick={toggleMenu} className='text-[#1A3C34]'>
             {isMenuOpen ? <FaXmark className="w-5 h-5" /> : <FaBars className="w-5 h-5" />}
@@ -90,7 +91,7 @@ const Navbar = () => {
           ))}
         </ul>
       </div>
-    </header>
+    </motion.header>
   );
 };
 
